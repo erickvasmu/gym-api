@@ -3,14 +3,14 @@ import { IsDate, IsNumber, IsString, MinLength } from 'class-validator';
 export class CreateStudentDto {
   @IsString()
   @MinLength(2)
-  name: string;
+  name!: string;
 
   @IsDate()
-  birthDate: Date;
+  birthDate!: Date;
 
   @IsNumber()
-  userId: number;
+  userId!: number;
 
   @IsNumber()
-  gymId: number;
+  gymId!: number;
 }

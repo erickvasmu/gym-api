@@ -3,17 +3,17 @@ import { IsString, IsNotEmpty } from 'class-validator';
 export class CreateTenantDto {
   @IsString()
   @IsNotEmpty()
-  name: string;
+  name!: string;
 
   @IsString()
   @IsNotEmpty()
-  address: string;
+  address!: string;
 
   @IsString()
   @IsNotEmpty()
-  phone: string;
+  phone!: string;
 
   @IsString()
   @IsNotEmpty()
-  schedule: string;
+  schedule!: string;
 }

@@ -11,12 +11,9 @@
     "outDir": "./dist",
     "incremental": true,
     "skipLibCheck": true,
-    "strict": false,
+    "strict": true,
     "types": ["node", "jest"],
-    "strictNullChecks": true,
     "forceConsistentCasingInFileNames": true,
-    "noImplicitAny": false,
-    "strictBindCallApply": false,
     "noFallthroughCasesInSwitch": false,
     "paths": {
       "@/*": ["./src/*"],

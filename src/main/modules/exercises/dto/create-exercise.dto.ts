@@ -3,15 +3,15 @@ import { IsNumber, IsString, MinLength } from 'class-validator';
 export class CreateExerciseDto {
   @IsString()
   @MinLength(2)
-  name: string;
+  name!: string;
 
   @IsString()
   @MinLength(5)
-  description: string;
+  description!: string;
 
   @IsNumber()
-  userId: number;
+  userId!: number;
 
   @IsNumber()
-  gymId: number;
+  gymId!: number;
 }
