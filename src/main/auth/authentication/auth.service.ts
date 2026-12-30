@@ -113,7 +113,9 @@ export class AuthJwtService {
 
       return res.send({ access_token: new_access_token });
     } catch (error) {
-      throw new UnauthorizedException('Invalid refresh token: ' + error);
+      throw new UnauthorizedException(
+        'Invalid refresh token: ' + String(error),
+      );
     }
   }
 
@@ -135,7 +137,9 @@ export class AuthJwtService {
         expiresIn: this.ACCESS_TOKEN_EXPIRES,
       });
     } catch (error) {
-      throw new UnauthorizedException('Invalid refresh token: ' + error);
+      throw new UnauthorizedException(
+        'Invalid refresh token: ' + String(error),
+      );
     }
   }
 }

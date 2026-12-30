@@ -3,21 +3,21 @@ import { IsDate, IsNumber, IsString, MinLength } from 'class-validator';
 export class CreatePaymentDto {
   @IsString()
   @MinLength(2)
-  amount: string;
+  amount!: string;
 
   @IsDate()
-  date: Date;
+  date!: Date;
 
   @IsString()
   @MinLength(2)
-  paymentMethod: string;
+  paymentMethod!: string;
 
   @IsNumber()
-  userId: number;
+  userId!: number;
 
   @IsNumber()
-  membershipId: number;
+  membershipId!: number;
 
   @IsNumber()
-  gymId: number;
+  gymId!: number;
 }

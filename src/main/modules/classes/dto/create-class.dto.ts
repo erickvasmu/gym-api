@@ -3,17 +3,17 @@ import { IsDateString, IsNumber, IsString, MinLength } from 'class-validator';
 export class CreateClassDto {
   @IsString()
   @MinLength(2)
-  name: string;
+  name!: string;
 
   @IsString()
-  description: string;
+  description!: string;
 
   @IsDateString()
-  date: string;
+  date!: string;
 
   @IsNumber()
-  trainerId: number;
+  trainerId!: number;
 
   @IsNumber()
-  gymId: number;
+  gymId!: number;
 }

@@ -17,7 +17,7 @@ import { FastifyReply, FastifyRequest } from 'fastify';
 
 @Controller('auth')
 export class AuthJwtController {
-  user: { id: string; email: string };
+  user!: { id: string; email: string };
 
   constructor(private authService: AuthJwtService) {}
 

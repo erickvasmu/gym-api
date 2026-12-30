@@ -3,15 +3,15 @@ import { IsNumber, IsString, MinLength } from 'class-validator';
 export class CreateInventoryDto {
   @IsString()
   @MinLength(2)
-  name: string;
+  name!: string;
 
   @IsString()
   @MinLength(2)
-  type: string;
+  type!: string;
 
   @IsNumber()
-  quantity: number;
+  quantity!: number;
 
   @IsNumber()
-  gymId: number;
+  gymId!: number;
 }
